@@ -2,536 +2,211 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="shortcut icon" type="image/png" href="./images/favicon.png" />
-
-  <title>
-    Muhammed Safvan P | Senior Software Developer | Dubai, UAE
-  </title>
-
-  <meta name="description" content="8+ years of experience in building cross-platform applications, specializing in Android and Flutter development.">
-  <meta name="keywords" content="Muhammed Safvan, Android Developer, Flutter Expert, Full Stack Developer, Cloud Solutions, Node.js, .NET, C#, Database Architect" />
-  
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
-  
-  <!-- Animate.css -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-  
-  <link rel="stylesheet" href="index.css" />
+  <meta charset="utf-8" />
+  <meta content="width=device-width,initial-scale=1" name="viewport" />
+  <meta content="Muhammed Safvan P — Senior software developer specializing in Flutter, Android and enterprise ERP."
+    name="description" />
+  <title>SafvanP | Senior Software Developer</title>
+  <link href="index.css" rel="stylesheet" />
+  <script defer="" src="index.js"></script>
+  <link href="images/favicon.png" rel="icon" />
 </head>
 
 <body>
-  <!-- Preloader -->
-  <div class="preloader">
-    <div class="preloader__circle"></div>
-  </div>
-
-  <!-- ***** Header ***** -->
-  <header class="header" role="banner" id="top">
-    <div class="row">
-      <nav class="nav" role="navigation">
-        <div class="nav__logo">
-          <span class="nav__logo-text"></span>
-        </div>
-        <ul class="nav__items">
-          <li class="nav__item"><a href="#work" class="nav__link">Projects</a></li>
-          <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-          <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
-          <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
-          <li class="nav__item">
-            <a href="#contact" class="nav__link nav__link--btn">Contact</a>
-          </li>
-        </ul>
-        <div class="nav__hamburger">
-          <div class="nav__hamburger-line"></div>
-          <div class="nav__hamburger-line"></div>
-          <div class="nav__hamburger-line"></div>
-        </div>
-      </nav>
-    </div>
-    
-    <div class="header__content">
-      <div class="row">
-        <div class="header__text-box">
-          <h1 class="heading-primary animate__animated animate__fadeIn">
-            <span class="heading-primary--main">Muhammed Safvan P</span>
-            <span class="heading-primary--sub">Senior Software Developer</span>
-          </h1>
-          <p class="header__description animate__animated animate__fadeIn animate__delay-1s">
-            Crafting innovative mobile & web solutions with 8+ years of expertise in Android, Flutter, and enterprise systems.
-          </p>
-          <div class="header__cta animate__animated animate__fadeIn animate__delay-1s">
-            <a href="#contact" class="btn btn--primary">Get in touch</a>
-            <a href="#work" class="btn btn--ghost">View Projects</a>
-          </div>
-        </div>
-      </div>
-    </div>
-    
-    <div class="header__scroll-indicator">
-      <span>Scroll Down</span>
-      <div class="header__scroll-arrow"></div>
-    </div>
+  <header>
+    <nav class="wrap"><a class="brand" href="#home">SafvanP<span>.</span></a><button aria-controls="links"
+        aria-expanded="false" id="menu">Menu</button>
+      <div id="links"><a href="#skills">Expertise</a><a href="#projects">Work</a><a href="#experience">Experience</a><a
+          href="#about">About</a><a href="#contact">Contact</a></div><button aria-label="Toggle light and dark theme"
+        id="theme">◐</button>
+    </nav>
   </header>
-
-  <main role="main">
-    <!-- ***** Skills ***** -->
-    <section class="skills" id="skills">
-      <div class="row">
-        <h2 class="section-title">Technical Expertise</h2>
-        <p class="section-subtitle">My core competencies across the development stack</p>
-        
-        <div class="skills__container">
-          <div class="skills__category">
-            <div class="skills__icon">
-              <i class="fas fa-mobile-alt"></i>
-            </div>
-            <h3>Mobile Development</h3>
-            <ul class="skills__list">
-              <li class="skills__item">
-                <span class="skills__name">Android (Java/Kotlin)</span>
-                <div class="skills__bar">
-                  <div class="skills__level skills__level--90"></div>
-                </div>
-              </li>
-              <li class="skills__item">
-                <span class="skills__name">Flutter</span>
-                <div class="skills__bar">
-                  <div class="skills__level skills__level--85"></div>
-                </div>
-              </li>
-              <li class="skills__item">
-                <span class="skills__name">Cross-platform</span>
-                <div class="skills__bar">
-                  <div class="skills__level skills__level--80"></div>
-                </div>
-              </li>
-            </ul>
-          </div>
-          
-          <div class="skills__category">
-            <div class="skills__icon">
-              <i class="fas fa-server"></i>
-            </div>
-            <h3>Backend Development</h3>
-            <ul class="skills__list">
-              <li class="skills__item">
-                <span class="skills__name">.NET/C#</span>
-                <div class="skills__bar">
-                  <div class="skills__level skills__level--85"></div>
-                </div>
-              </li>
-              <li class="skills__item">
-                <span class="skills__name">Node.js</span>
-                <div class="skills__bar">
-                  <div class="skills__level skills__level--80"></div>
-                </div>
-              </li>
-              <li class="skills__item">
-                <span class="skills__name">API Development</span>
-                <div class="skills__bar">
-                  <div class="skills__level skills__level--90"></div>
-                </div>
-              </li>
-            </ul>
-          </div>
-          
-          <div class="skills__category">
-            <div class="skills__icon">
-              <i class="fas fa-database"></i>
-            </div>
-            <h3>Database & ERP</h3>
-            <ul class="skills__list">
-              <li class="skills__item">
-                <span class="skills__name">MSSQL/MySQL</span>
-                <div class="skills__bar">
-                  <div class="skills__level skills__level--90"></div>
-                </div>
-              </li>
-              <li class="skills__item">
-                <span class="skills__name">ERP Systems</span>
-                <div class="skills__bar">
-                  <div class="skills__level skills__level--85"></div>
-                </div>
-              </li>
-              <li class="skills__item">
-                <span class="skills__name">Crystal Reports</span>
-                <div class="skills__bar">
-                  <div class="skills__level skills__level--80"></div>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
+  <main class="wrap">
+    <section class="hero" id="home">
+      <div>
+        <p class="eyebrow">SOFTWARE DEVELOPER / DUBAI, UAE</p>
+        <h1>Muhammed<br />Safvan P<span>.</span></h1>
+        <h2>I build software that makes businesses smarter.</h2>
+        <p>Senior software developer specializing in Android, Flutter, C#/.NET and enterprise ERP systems.</p>
+        <div class="actions"><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn"
+            href="SAFVAN.pdf">View résumé</a><a class="btn" href="https://github.com/safvanp">GitHub ↗</a></div>
+      </div>
+      <div class="portrait"><img alt="Muhammed Safvan P" src="images/profile_pic.jpg" />
+        <div class="portrait-label">DESIGN · CODE · BUILD</div>
       </div>
     </section>
-
-    <!-- ***** Experience ***** -->
-    <section class="experience" id="experience">
-      <div class="row">
-        <h2 class="section-title">Professional Journey</h2>
-        <p class="section-subtitle">My career path and key achievements</p>
-        
-        <div class="experience__timeline">
-          <div class="experience__item">
-            <div class="experience__date">2024 - Present</div>
-            <div class="experience__content">
-              <h3>Senior Software Developer (ERP – C# .NET)</h3>
-              <h4>YAMY ACCOUNTING & BOOKKEEPING, Dubai, UAE</h4>
-              <ul>
-                <li>Designed, developed, and maintained a full-scale ERP system using C#, .NET, and MySQL Server</li>
-                <li>Delivered core business modules including Inventory, Construction, Restaurant POS, Finance, HR, and Reporting</li>
-                <li>Developed role-based access control, RFID-based stock tracking, and optimized Crystal Report generation (3x faster)</li>
-                <li>Led code reviews, mentored junior developers, and implemented clean architecture and Agile best practices</li>
-              </ul>
-            </div>
+    <div class="stats">
+      <article><strong>10+</strong>
+        <p>Years of experience</p>
+      </article>
+      <article><strong>15+</strong>
+        <p>ERP modules</p>
+      </article>
+      <article><strong>10K+</strong>
+        <p>SherAcc app downloads</p>
+      </article>
+    </div>
+    <section id="skills">
+      <p class="eyebrow">01 / EXPERTISE</p>
+      <h2>Turning ideas into digital solutions.</h2>
+      <div class="grid">
+        <article><span class="symbol">01</span>
+          <h3>Mobile development</h3>
+          <div class="chips">
+            <span>Android</span><span>Java</span><span>Kotlin</span><span>Flutter</span><span>Dart</span><span>Cross-platform</span>
           </div>
-          
-          <div class="experience__item">
-            <div class="experience__date">2021 - 2024</div>
-            <div class="experience__content">
-              <h3>Senior Software Developer</h3>
-              <h4>SherSoft, India</h4>
-              <ul>
-                <li>Led development of cross-platform ERP solution using Flutter and Node.js</li>
-                <li>Architected database structure for optimal performance with SQL/NoSQL hybrid</li>
-                <li>Mentored junior developers in mobile app best practices</li>
-              </ul>
-            </div>
-          </div>
-          
-          <div class="experience__item">
-            <div class="experience__date">2018 - 2021</div>
-            <div class="experience__content">
-              <h3>Software Developer</h3>
-              <h4>SherSoft, India</h4>
-              <ul>
-                <li>Developed SherAcc Android accounting app with 10,000+ downloads</li>
-                <li>Implemented restaurant KOT system reducing order errors by 40%</li>
-                <li>Optimized SQL queries improving report generation speed by 60%</li>
-              </ul>
-            </div>
-          </div>
-        </div>
+        </article>
+        <article><span class="symbol">02</span>
+          <h3>Enterprise solutions</h3>
+          <div class="chips"><span>C#</span><span>.NET</span><span>ERP</span><span>POS</span><span>Crystal
+              Reports</span></div>
+        </article>
+        <article><span class="symbol">03</span>
+          <h3>Backend &amp; web</h3>
+          <div class="chips"><span>Node.js</span><span>Express</span><span>REST
+              APIs</span><span>React</span><span>JavaScript</span></div>
+        </article>
+        <article><span class="symbol">04</span>
+          <h3>Databases</h3>
+          <div class="chips"><span>SQL
+              Server</span><span>MySQL</span><span>SQLite</span><span>Firebase</span><span>MongoDB</span></div>
+        </article>
+        <article><span class="symbol">05</span>
+          <h3>Flutter architecture</h3>
+          <div class="chips"><span>Provider</span><span>Scoped Model</span><span>Dio</span><span>Hive</span></div>
+        </article>
+        <article><span class="symbol">06</span>
+          <h3>Hardware integration</h3>
+          <div class="chips"><span>Urovo</span><span>Sunmi</span><span>RFID</span><span>Bluetooth</span><span>Thermal
+              printing</span></div>
+        </article>
       </div>
     </section>
-
-    <!-- ***** Projects ***** -->
-    <section class="work" id="work">
-      <div class="row">
-        <h2 class="section-title">Featured Projects</h2>
-        <p class="section-subtitle">A selection of my recent work</p>
-        
-        <div class="work__filter">
-          <button class="work__filter-btn active" data-filter="all">All</button>
-          <button class="work__filter-btn" data-filter="mobile">Mobile</button>
-          <button class="work__filter-btn" data-filter="web">Web</button>
-          <button class="work__filter-btn" data-filter="erp">ERP</button>
-        </div>
-        
-        <div class="work__grid">
-          <!-- YAMY ERP Project -->
-          <div class="work__card" data-category="erp">
-            <div class="work__card-image">
-              <img src="./images/yamy-erp.jpg" alt="YAMY ERP System">
-              <div class="work__card-overlay">
-                <div class="work__card-content">
-                  <h3>Manufacturing ERP System</h3>
-                  <p>C#, .NET, MySQL, Crystal Reports</p>
-                  <a href="#" class="work__card-link">View Project</a>
-                </div>
-              </div>
-            </div>
-            <div class="work__card-details">
-              <h3>YAMY ERP System</h3>
-              <p>Comprehensive manufacturing ERP with inventory, construction, POS, and finance modules.</p>
-              <div class="work__card-tags">
-                <span>.NET</span>
-                <span>C#</span>
-                <span>MySQL</span>
-                <span>Crystal Reports</span>
-              </div>
-            </div>
-          </div>
-          
-          <!-- ERP Project -->
-          <div class="work__card" data-category="erp">
-            <div class="work__card-image">
-              <img src="./images/erp-project.png" alt="ERP Application">
-              <div class="work__card-overlay">
-                <div class="work__card-content">
-                  <h3>Cross-platform ERP Solution</h3>
-                  <p>Flutter, Node.js, MSSQL, Firebase</p>
-                  <a href="http://shersoftware.in" target="_blank" class="work__card-link">View Project</a>
-                </div>
-              </div>
-            </div>
-            <div class="work__card-details">
-              <h3>ERP Application</h3>
-              <p>Comprehensive business management solution integrating inventory, HR, and sales modules.</p>
-              <div class="work__card-tags">
-                <span>Flutter</span>
-                <span>Node.js</span>
-                <span>MSSQL</span>
-                <span>Firebase</span>
-              </div>
-            </div>
-          </div>
-          
-          <!-- SherAcc Project -->
-          <div class="work__card" data-category="mobile">
-            <div class="work__card-image">
-              <img src="./images/sheracc-app.png" alt="SherAcc Mobile App">
-              <div class="work__card-overlay">
-                <div class="work__card-content">
-                  <h3>Accounting & Inventory</h3>
-                  <p>Android, Java, SQLite</p>
-                  <a href="#" class="work__card-link">View Project</a>
-                </div>
-              </div>
-            </div>
-            <div class="work__card-details">
-              <h3>SherAcc Mobile App</h3>
-              <p>Android-based accounting solution with inventory management and reporting.</p>
-              <div class="work__card-tags">
-                <span>Android</span>
-                <span>Java</span>
-                <span>SQLite</span>
-                <span>Kotlin</span>
-              </div>
-            </div>
-          </div>
-          
-          <!-- Restaurant KOT -->
-          <div class="work__card" data-category="mobile">
-            <div class="work__card-image">
-              <img src="./images/SherHotel.png" alt="Restaurant KOT System">
-              <div class="work__card-overlay">
-                <div class="work__card-content">
-                  <h3>Restaurant KOT System</h3>
-                  <p>Android, Kotlin, MSSQL</p>
-                  <a href="#" class="work__card-link">View Project</a>
-                </div>
-              </div>
-            </div>
-            <div class="work__card-details">
-              <h3>Restaurant KOT System</h3>
-              <p>Kitchen order tracking solution with real-time updates and printing.</p>
-              <div class="work__card-tags">
-                <span>Android</span>
-                <span>Kotlin</span>
-                <span>MSSQL</span>
-                <span>Bluetooth</span>
-              </div>
-            </div>
-          </div>
-        </div>
+    <section id="projects">
+      <p class="eyebrow">02 / SELECTED WORK</p>
+      <h2>Software built for real-world needs.</h2>
+      <div aria-label="Project filters" class="filters"><button aria-pressed="true"
+          data-filter="all">All</button><button aria-pressed="false" data-filter="mobile">Mobile</button><button
+          aria-pressed="false" data-filter="erp">ERP</button><button aria-pressed="false" data-filter="opensource">Open
+          source</button></div>
+      <div class="grid projects">
+        <article data-category="mobile">
+          <div aria-hidden="true" class="cover tape">◉ ━ ◉</div>
+          <h3>Tape Music Player</h3>
+          <p>A cassette-inspired music player with animated reels and playlists.</p>
+          <p class="tags">Flutter / Dart</p><a
+            href="https://play.google.com/store/apps/details?id=com.safvanp.tape_player">Google Play ↗</a>
+        </article>
+        <article data-category="erp">
+          <div class="cover">ERP<span>Enterprise systems</span></div>
+          <h3>YAMY ERP</h3>
+          <p>Full-scale manufacturing and restaurant ERP with inventory, construction, finance, HR, reporting,
+            role-based access and RFID stock tracking. Reported operational efficiency improvement: 40%.</p>
+          <p class="tags">C# / .NET / MySQL / Crystal Reports</p>
+        </article>
+        <article data-category="erp mobile"><img alt="ERP dashboard" class="cover" src="images/erp-project.png" />
+          <h3>Cross-platform ERP</h3>
+          <p>Cross-platform business management solution integrating inventory, HR and sales. Provider, Scoped Model,
+            Dio and Hive.</p>
+          <p class="tags">Flutter / Node.js / MSSQL / Firebase</p><a href="http://shersoftware.in">Company website ↗</a>
+        </article>
+        <article data-category="mobile erp"><img alt="SherAcc application" class="cover" src="images/sheracc-app.png" />
+          <h3>SherAcc</h3>
+          <p>Android accounting, inventory and reporting solution with 10,000+ downloads.</p>
+          <p class="tags">Android / Java / Kotlin / SQLite</p>
+        </article>
+        <article data-category="mobile erp"><img alt="Restaurant ordering interface" class="cover"
+            src="images/SherHotel.png" />
+          <h3>Restaurant KOT</h3>
+          <p>Kitchen order tracking with real-time updates, billing and thermal printing.</p>
+          <p class="tags">Android / Kotlin / MSSQL / Bluetooth</p>
+        </article>
+        <article data-category="opensource">
+          <div class="cover">&lt;/&gt;<span>Developer tools</span></div>
+          <h3>esc_pos_utils_x</h3>
+          <p>Flutter utilities for ESC/POS receipt printing.</p>
+          <p class="tags">Dart / Printing</p><a href="https://pub.dev/packages/esc_pos_utils_x">View package ↗</a>
+        </article>
+        <article data-category="opensource">
+          <div class="cover">POS<span>Device integration</span></div>
+          <h3>Urovo POS Printer</h3>
+          <p>Flutter printing utility for Urovo POS devices.</p>
+          <p class="tags">Flutter / Urovo</p><a href="https://pub.dev/packages/flutter_urovo_pos_printer_plugin">View
+            package ↗</a>
+        </article>
+        <article data-category="opensource">
+          <div class="cover">API<span>Hardware integration</span></div>
+          <h3>Sunmi &amp; vpos.api</h3>
+          <p>Sunmi POS printing integration and unified Android printing/scanning API.</p>
+          <p class="tags">Android / POS / Printing / Scanning</p>
+        </article>
       </div>
     </section>
-
-    <!-- ***** About ***** -->
-    <section class="about" id="about">
-      <div class="row">
-        <div class="about__content">
-          <div class="about__text">
-            <h2 class="section-title">About Me</h2>
-            <p class="section-subtitle">Who I am and what I do</p>
-            
-            <div class="about__bio">
-              <p>
-                I'm a Dubai-based senior software developer specializing in enterprise solutions with 8+ years of experience. 
-                My expertise spans mobile development (Android/Flutter) and comprehensive ERP systems using .NET/C#.
-              </p>
-              <p>
-                Currently at YAMY Accounting & Bookkeeping, I lead the development of sophisticated ERP solutions 
-                for manufacturing and construction sectors. My approach combines technical excellence with deep 
-                understanding of business processes to deliver systems that drive operational efficiency.
-              </p>
-              <p>
-                Beyond coding, I'm passionate about mentoring developers, optimizing system architectures, 
-                and staying at the forefront of technology trends in the UAE's dynamic tech landscape.
-              </p>
-            </div>
-            
-            <div class="about__stats">
-              <div class="about__stat">
-                <span class="about__stat-number">8+</span>
-                <span class="about__stat-label">Years Experience</span>
-              </div>
-              <div class="about__stat">
-                <span class="about__stat-number">15+</span>
-                <span class="about__stat-label">ERP Modules</span>
-              </div>
-              <div class="about__stat">
-                <span class="about__stat-number">10K+</span>
-                <span class="about__stat-label">App Downloads</span>
-              </div>
-            </div>
-            
-            <div class="about__cta">
-              <a href="./SAFVAN.pdf" class="btn btn--primary" download>
-                <i class="fas fa-download"></i> Download CV
-              </a>
-              <a href="#contact" class="btn btn--secondary">
-                <i class="fas fa-paper-plane"></i> Hire Me
-              </a>
-            </div>
-          </div>
-          
-          <div class="about__photo-container">
-            <div class="about__photo-wrapper">
-              <img class="about__photo" src="./images/profile_pic.jpg" alt="Muhammed Safvan P" />
-              <div class="about__photo-border"></div>
-            </div>
-            <div class="about__photo-info">
-              <p><i class="fas fa-map-marker-alt"></i> Dubai, UAE</p>
-              <p><i class="fas fa-envelope"></i> safvanp19@gmail.com</p>
-              <p><i class="fas fa-phone"></i> +971 XX XXXX XXXX</p>
-            </div>
-          </div>
-        </div>
+    <section id="experience">
+      <p class="eyebrow">03 / EXPERIENCE</p>
+      <h2>Professional journey.</h2>
+      <div class="timeline">
+        <article>
+          <p class="tags">2024 - Present</p>
+          <h3>Senior Software Developer (ERP – C# .NET)</h3>
+          <p>YAMY ACCOUNTING &amp; BOOKKEEPING, Dubai, UAE</p>
+          <ul>
+            <li>Designed, developed, and maintained a full-scale ERP system using C#, .NET, and MySQL Server</li>
+            <li>Delivered core business modules including Inventory, Construction, Restaurant POS, Finance, HR, and
+              Reporting</li>
+            <li>Developed role-based access control, RFID-based stock tracking, and optimized Crystal Report generation
+              (3x faster)</li>
+            <li>Led code reviews, mentored junior developers, and implemented clean architecture and Agile best
+              practices</li>
+          </ul>
+        </article>
+        <article>
+          <p class="tags">2021 - 2024</p>
+          <h3>Senior Software Developer</h3>
+          <p>SherSoft, India</p>
+          <ul>
+            <li>Led development of cross-platform ERP solution using Flutter and Node.js</li>
+            <li>Architected database structure for optimal performance with SQL/NoSQL hybrid</li>
+            <li>Mentored junior developers in mobile app best practices</li>
+          </ul>
+        </article>
+        <article>
+          <p class="tags">2018 - 2021</p>
+          <h3>Software Developer</h3>
+          <p>SherSoft, India</p>
+          <ul>
+            <li>Developed SherAcc Android accounting app with 10,000+ downloads</li>
+            <li>Implemented restaurant KOT system reducing order errors by 40%</li>
+            <li>Optimized SQL queries improving report generation speed by 60%</li>
+          </ul>
+        </article>
       </div>
     </section>
-
-    <!-- ***** Contact ***** -->
+    <section id="about">
+      <p class="eyebrow">04 / ABOUT</p>
+      <h2>Developer. Problem solver. Creator.</h2>
+      <p class="intro">Dubai-based full-stack developer with 10+ years of experience in mobile and enterprise
+        application development. I specialize in Android (Java/Kotlin), Flutter and ERP systems using C#/.NET, with a
+        focus on clean architecture, intuitive UI/UX and reliable backend systems.</p>
+      <p>At YAMY Accounting &amp; Bookkeeping, I develop ERP solutions for manufacturing and construction. I am
+        passionate about mentoring developers, optimizing system architecture and creating practical business solutions.
+      </p>
+      <p>Through SafvanP Code, I aim to share beginner-friendly development tutorials.</p><a
+        href="https://safvanp.github.io/">Explore SafvanP ↗</a>
+    </section>
     <section class="contact" id="contact">
-      <div class="row">
-        <div class="contact__content">
-          <div class="contact__info">
-            <h2 class="section-title">Get In Touch</h2>
-            <p class="section-subtitle">Let's discuss your project</p>
-            
-            <p class="contact__text">
-              Interested in working together or have questions about ERP or mobile development solutions? 
-              I'm currently available for consulting and full-time opportunities in Dubai.
-            </p>
-            
-            <div class="contact__details">
-              <div class="contact__detail">
-                <i class="fas fa-envelope"></i>
-                <div>
-                  <h4>Email</h4>
-                  <a href="mailto:safvanp19@gmail.com">safvanp19@gmail.com</a>
-                </div>
-              </div>
-              
-              <div class="contact__detail">
-                <i class="fas fa-phone"></i>
-                <div>
-                  <h4>Phone</h4>
-                  <a href="tel:+971XXXXXXXXX">+971 XX XXXX XXXX</a>
-                </div>
-              </div>
-              
-              <div class="contact__detail">
-                <i class="fas fa-map-marker-alt"></i>
-                <div>
-                  <h4>Location</h4>
-                  <span>Dubai, United Arab Emirates</span>
-                </div>
-              </div>
-            </div>
-            
-            <div class="contact__social">
-              <a href="https://twitter.com/safvanp19" target="_blank" class="contact__social-link">
-                <i class="fab fa-twitter"></i>
-              </a>
-              <a href="https://github.com/safvanp" target="_blank" class="contact__social-link">
-                <i class="fab fa-github"></i>
-              </a>
-              <a href="https://www.linkedin.com/in/muhammed-safvan-p-b32506145/" target="_blank" class="contact__social-link">
-                <i class="fab fa-linkedin-in"></i>
-              </a>
-            </div>
-          </div>
-          
-          <form class="contact__form">
-            <div class="contact__form-group">
-              <input type="text" class="contact__form-input" placeholder="Your Name" required>
-            </div>
-            
-            <div class="contact__form-group">
-              <input type="email" class="contact__form-input" placeholder="Your Email" required>
-            </div>
-            
-            <div class="contact__form-group">
-              <input type="text" class="contact__form-input" placeholder="Subject">
-            </div>
-            
-            <div class="contact__form-group">
-              <textarea class="contact__form-textarea" placeholder="Your Message" required></textarea>
-            </div>
-            
-            <button type="submit" class="btn btn--primary">
-              <i class="fas fa-paper-plane"></i> Send Message
-            </button>
-          </form>
-        </div>
-      </div>
+      <p class="eyebrow">05 / CONTACT</p>
+      <h2>Let's build something great.</h2>
+      <p>Get in touch for development, collaboration or consulting.</p><a class="btn primary"
+        href="mailto:safvanp19@gmail.com">Email me ↗</a>
+      <p>Dubai, UAE · <a href="mailto:safvanp19@gmail.com">safvanp19@gmail.com</a></p>
+      <div class="social"><a href="https://github.com/safvanp">GitHub ↗</a><a
+          href="https://www.linkedin.com/in/muhammed-safvan-p-b32506145/">LinkedIn ↗</a><a
+          href="https://twitter.com/safvanp19">X / Twitter ↗</a></div>
     </section>
   </main>
-
-  <!-- ***** Footer ***** -->
-  <footer class="footer">
-    <div class="row">
-      <div class="footer__content">
-        <div class="footer__logo">
-          <span>MS</span>
-        </div>
-        
-        <div class="footer__links">
-          <ul>
-            <li><h4>Quick Links</h4></li>
-            <li><a href="#top">Home</a></li>
-            <li><a href="#work">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-          
-          <ul>
-            <li><h4>Services</h4></li>
-            <li><a href="#">ERP Development</a></li>
-            <li><a href="#">Mobile Apps</a></li>
-            <li><a href="#">System Architecture</a></li>
-            <li><a href="#">Consulting</a></li>
-          </ul>
-          
-          <ul>
-            <li><h4>Contact</h4></li>
-            <li><a href="mailto:safvanp19@gmail.com">safvanp19@gmail.com</a></li>
-            <li><a href="tel:+971XXXXXXXXX">+971 XX XXXX XXXX</a></li>
-            <li>Dubai, UAE</li>
-          </ul>
-        </div>
-      </div>
-      
-      <div class="footer__bottom">
-        <p>&copy; 2024 Muhammed Safvan P. All rights reserved.</p>
-        
-        <div class="footer__legal">
-          <a href="#">Privacy Policy</a>
-          <a href="#">Terms of Service</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Back to Top Button -->
-  <a href="#top" class="back-to-top" title="Back to Top">
-    <i class="fas fa-arrow-up"></i>
-  </a>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
-  <script src="./index.js"></script>
+  <footer class="wrap">© <span id="year">2026</span> SafvanP. <a href="https://github.com/safvanp">GitHub</a></footer><a
+    aria-label="Back to top" class="back-top" hidden="" href="#home">↑</a>
 </body>
 
 </html>
